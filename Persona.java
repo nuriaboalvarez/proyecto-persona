@@ -26,4 +26,9 @@ public class Persona {
     public int getEdadPersona() {
         return edad;
     }
+    
+    public void imprimirDetalles() {
+        System.out.println("Nombre:" + nombre);
+        System.out.println("Edad:" + edad);
+    }
 }
