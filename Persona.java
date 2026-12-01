@@ -31,4 +31,14 @@ public class Persona {
         System.out.println("Nombre:" + nombre);
         System.out.println("Edad:" + edad);
     }
+    
+    public boolean esMayorDeEdad() {
+        if(edad >= 18) {
+            return true;
+        }
+        
+        else {
+            return false;
+        }
+    }
 }
