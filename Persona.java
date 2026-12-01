@@ -60,7 +60,7 @@ public class Persona {
         if (edadAComparar == edad ) {
             System.out.println(nombre + " tiene" + edadAComparar + " años");
         }
-        if (edadAComparar > edad ) {
+        else if (edadAComparar > edad ) {
             System.out.println(nombre + " tiene más de" + edadAComparar + " años");
         }
         else {
