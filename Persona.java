@@ -36,9 +36,12 @@ public class Persona {
         if(edad >= 18) {
             return true;
         }
-        
         else {
             return false;
         }
+    }
+    
+    public void cumplirAnos() {
+        edad = edad + 1;
     }
 }
