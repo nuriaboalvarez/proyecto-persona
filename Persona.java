@@ -44,4 +44,15 @@ public class Persona {
     public void cumplirAnos() {
         edad = edad + 1;
     }
+    public String obtenerEtapaDeVida() {
+        if(edad < 18) {
+            return "Menor de edad";
+        }
+        if (edad >= 18 && edad < 65) {
+            return "Adulto";
+        }
+        else {
+            return "Jubilado";
+        }
+    }
 }
