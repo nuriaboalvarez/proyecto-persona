@@ -55,4 +55,16 @@ public class Persona {
             return "Jubilado";
         }
     }
+    
+     public void imprimirSiEsMayorQue(int edadAComparar) {
+        if (edadAComparar == edad ) {
+            System.out.println(nombre + " tiene" + edadAComparar + " años");
+        }
+        if (edadAComparar > edad ) {
+            System.out.println(nombre + " tiene más de" + edadAComparar + " años");
+        }
+        else {
+            System.out.println(nombre + " tiene menos de" + edadAComparar + " años");
+        }
+    }
 }

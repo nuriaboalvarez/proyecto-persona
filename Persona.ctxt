@@ -16,4 +16,6 @@ comment6.params=
 comment6.target=void\ cumplirAnos()
 comment7.params=
 comment7.target=java.lang.String\ obtenerEtapaDeVida()
-numComments=8
+comment8.params=edadAComparar
+comment8.target=void\ imprimirSiEsMayorQue(int)
+numComments=9
