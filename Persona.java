@@ -67,4 +67,20 @@ public class Persona {
             System.out.println(nombre + " tiene menos de" + edadAComparar + " años");
         }
     }
+    
+    public void diagnosticoDeVoto() {
+        boolean puedeVotar = edad >= 18;
+        if (edad >= 18) {
+            System.out.println (nombre + " puede votar.");
+            if (edad >= 60) {
+            System.out.println (nombre + " votará a un partido conservador.");
+            }
+            else {
+            System.out.println (nombre + " votará a un partido progresista.");
+            }
+        }            
+        else {
+            System.out.println ("No tiene edad para votar.");
+        }
+    }
 }
